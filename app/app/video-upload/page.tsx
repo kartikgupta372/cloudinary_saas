@@ -8,4 +8,4 @@ function VideoUpload() {
   )
 }
 
-export defauln VideoUpload
+export default VideoUpload
